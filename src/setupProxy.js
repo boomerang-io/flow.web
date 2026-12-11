@@ -1,8 +1,8 @@
-const proxy = require("http-proxy-middleware");
+const { createProxyMiddleware } = require("http-proxy-middleware");
 const portForwardMap = require("./setupPortForwarding");
 const REACT_APP_PORT_FORWARD = process.env.REACT_APP_PORT_FORWARD;
 
-module.exports = function(app) {
+module.exports = function (app) {
   if (REACT_APP_PORT_FORWARD) {
     Object.entries(portForwardMap).forEach(([path, port]) => {
       if (!path) {
@@ -15,7 +15,7 @@ module.exports = function(app) {
       });
       app.use(
         path,
-        proxy({
+        createProxyMiddleware({
           target: `http://localhost:${port}`,
           changeOrigin: true,
         })
