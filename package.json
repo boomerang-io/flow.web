@@ -3,7 +3,7 @@
   "version": "3.11.0",
   "private": true,
   "engines": {
-    "node": ">=22.22.0"
+    "node": ">=26.12.1"
   },
   "homepage": "https://useboomerang.io",
   "sideEffects": false,
@@ -139,7 +139,7 @@
   },
   "pnpm": {
     "overrides": {
-      "axios": "^1.18.0",
+      "axios": "^1.21.0",
       "@babel/runtime": "^7.29.6",
       "@babel/core": "^7.29.6",
       "@tootallnate/once": "2.0.1",
@@ -148,8 +148,8 @@
       "fast-uri": "^3.1.9",
       "immutable": "4.3.9",
       "postcss": "8.5.23",
-      "postcss-selector-parser@6.1.2": "6.1.5",
-      "postcss-selector-parser@7.1.0": "7.1.6",
+      "postcss-selector-parser@6.1.5": "^6.1.6",
+      "postcss-selector-parser@7.1.6": "^7.1.8",
       "svgo": "2.8.4",
       "eslint>js-yaml": "4.3.2",
       "svgo>js-yaml": "3.15.2",
@@ -160,7 +160,7 @@
       "json5": "^1.0.2",
       "source-map-js": "1.2.2",
       "underscore": "1.13.8",
-      "ws": "^8.21.0",
+      "ws": "^8.23.0",
       "decode-uri-component": "0.2.2",
       "nth-check": "2.1.1",
       "loader-utils": "^1.4.1",
@@ -172,11 +172,12 @@
       "lodash-template": "^4.18.0",
       "lodash.omit": "^4.18.0",
       "lodash.unset": "^4.18.0",
-      "dompurify": "^3.4.16",
+      "domutils": "4.1.0",
+      "dompurify": "^3.5.0",
       "cross-spawn": "^7.0.5",
       "braces": "^3.0.3",
       "cssom": "0.5.0",
-      "protobufjs": "7.6.5",
+      "protobufjs": "^7.6.6",
       "qs": "^6.16.2",
       "validator": "^13.15.22",
       "webpack-dev-server": "^5.2.7",
@@ -184,7 +185,7 @@
       "compression": "1.8.2",
       "proxy-addr": "2.0.8",
       "@cypress/request>uuid": "8.3.2",
-      "websocket-driver": "0.7.5",
+      "websocket-driver": "^0.8.0",
       "uuid": "^14.0.0",
       "flatted": "^3.4.2",
       "picomatch": "^2.3.2",
@@ -202,7 +203,7 @@
       "moment": "^2.31.0",
       "rollup": "^2.80.0",
       "open": "^11.0.0",
-      "minimatch@9": "^11.0.1"
+      "minimatch@9": "^11.0.10"
     }
   },
   "browserslist": {
